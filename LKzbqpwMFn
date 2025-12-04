@@ -1,0 +1,11 @@
+```python
+import random
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+selected_name = random.choice(names)
+
+ages = [25, 30, 35, 40, 45]
+selected_age = random.choice(ages)
+
+print(f"{selected_name} is {selected_age} years old.")
+```
